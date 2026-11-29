@@ -1,0 +1,10 @@
+media:
+  input: public/images
+  output: images
+
+content:
+  - name: menu
+    label: NightBite Menu
+    type: file
+    path: public/menu-data.json
+    format: json
